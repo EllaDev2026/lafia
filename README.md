@@ -5,6 +5,8 @@ researchers can query. The interface is in French.
 
 **Answer to the research question: 66 patients.**
 
+Demo (90 seconds): [docs/LAFIA_Demo.mp4](docs/LAFIA_Demo.mp4). Design, limits and AI log: [DESIGN.md](DESIGN.md).
+
 ## Requirements
 
 - Node.js 22 or later
