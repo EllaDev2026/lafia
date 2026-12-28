@@ -5,7 +5,7 @@ researchers can query. The interface is in French.
 
 **Answer to the research question: 66 patients.**
 
-Demo (90 seconds): [watch the video](https://cdn.jsdelivr.net/gh/EllaDev2026/lafia@d99b741/docs/LAFIA_Demo.mp4). Design, limits and AI log: [DESIGN.md](DESIGN.md).
+Demo (90 seconds): [watch the video](https://cdn.jsdelivr.net/gh/EllaDev2026/lafia@d99b741/docs/LAFIA_Demo.mp4). Online version (saved totals only): [lafia-jet.vercel.app](https://lafia-jet.vercel.app). Design, limits and AI log: [DESIGN.md](DESIGN.md).
 
 ## Requirements
 
