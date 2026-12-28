@@ -11,7 +11,19 @@ researchers can query. The interface is in French.
 - MySQL 8. LAFIA finds `mysqld` in the PATH or in MAMP and starts its own private local database on port 3307,
   so there is nothing to configure. To use another MySQL server, copy `backend/.env.example` to `backend/.env`.
 
-Tested on macOS with Node 26 and MySQL 8.0.
+Tested on macOS with Node 26 and MySQL 8.0. Not tested on Windows or Linux, nor with Docker.
+
+No MySQL on your computer? With Docker, start one and put these three lines in `backend/.env`:
+
+```bash
+docker run -d --name lafia-mysql -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -p 127.0.0.1:3308:3306 mysql:8.0
+```
+
+```
+DB_HOST=127.0.0.1
+DB_PORT=3308
+DB_USER=root
+```
 
 ## Run
 

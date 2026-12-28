@@ -35,7 +35,7 @@ A separate Python script, using the raw files and none of the LAFIA code, also g
 - Medical codes other than those in the brief appear in English. Brand names we do not know are kept as written.
 - A lab code missing from our unit list keeps its original unit.
 
-## AI log (draft, to be reviewed by the author)
+## AI log
 
 - **Used for:** Claude Code wrote most of the code, tests and this document, from the author's instructions on the
   screens, the audience and the scope.

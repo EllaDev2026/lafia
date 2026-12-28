@@ -13,11 +13,13 @@ const connection = usesOwnServer
 
 function findMysqld() {
   const mamp = '/Applications/MAMP/Library/bin';
+  const windows = path.join(process.env.ProgramFiles ?? 'C:\\Program Files', 'MySQL');
   const candidates = [
     process.env.MYSQLD_PATH,
-    ...(process.env.PATH ?? '').split(path.delimiter).map((folder) => path.join(folder, 'mysqld')),
+    ...(process.env.PATH ?? '').split(path.delimiter).map((folder) => path.join(folder, process.platform === 'win32' ? 'mysqld.exe' : 'mysqld')),
     '/usr/sbin/mysqld', '/usr/local/mysql/bin/mysqld', '/opt/homebrew/bin/mysqld',
     ...(existsSync(mamp) ? readdirSync(mamp).filter((name) => /^mysql8\d/.test(name)).map((name) => path.join(mamp, name, 'bin/mysqld')) : []),
+    ...(existsSync(windows) ? readdirSync(windows).filter((name) => /Server 8/.test(name)).map((name) => path.join(windows, name, 'bin/mysqld.exe')) : []),
   ];
   return candidates.find((file) => file && existsSync(file));
 }
