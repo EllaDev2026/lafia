@@ -1,0 +1,11 @@
+{
+  "framework": null,
+  "installCommand": "npm ci --prefix frontend",
+  "buildCommand": "npm run build --prefix frontend",
+  "outputDirectory": "frontend/dist",
+  "functions": { "api/online.js": { "includeFiles": "api/results.json" } },
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "/api/online?path=:path*" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}

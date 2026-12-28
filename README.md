@@ -5,7 +5,7 @@ researchers can query. The interface is in French.
 
 **Answer to the research question: 66 patients.**
 
-Demo (90 seconds): [docs/LAFIA_Demo.mp4](docs/LAFIA_Demo.mp4). Design, limits and AI log: [DESIGN.md](DESIGN.md).
+Demo (90 seconds): [watch the video](https://cdn.jsdelivr.net/gh/EllaDev2026/lafia@d99b741/docs/LAFIA_Demo.mp4). Design, limits and AI log: [DESIGN.md](DESIGN.md).
 
 ## Requirements
 
@@ -58,6 +58,7 @@ The server only accepts connections from the same computer.
 | `backend/src/app.js` | Query API |
 | `backend/tests/` | Tests and bad inputs |
 | `frontend/src/` | React interface |
+| `api/` | Online version (Vercel): saved totals only, no patient data, answers only the research question |
 
 Every rejected row is recorded with its file, line, rule and reason in the `rejections` table and in
 `backend/output/lignes-rejetees.csv`, without any patient ID.
