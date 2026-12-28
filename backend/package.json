@@ -1,0 +1,20 @@
+{
+  "name": "lafia-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "pipeline": "node src/cli.js",
+    "start": "node src/server.js",
+    "bad-inputs": "node tests/bad-inputs.js",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  }
+}

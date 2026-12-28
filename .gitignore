@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+.env
+.env.local
+# Aucune donnée ni clé ne doit être publiée
+*.csv
+!backend/tests/bad-inputs/*.csv
+!exemple-6-patients/*.csv
+.secret
+.mysql
+uploads
+output

@@ -1,0 +1,46 @@
+/* Design tokens : toutes les couleurs et tailles de l'application partent d'ici. */
+:root {
+  /* Palette de la charte */
+  --blue: #096db7;
+  --sky: #55aeff;
+  --magenta: #c93992;
+  --pink: #ff88cc;
+  --white: #ffffff;
+
+  /* Teintes calculées à partir de la charte */
+  --blue-dark: #07528a;
+  --blue-soft: #e4f2ff;
+  --blue-mid: #c9e4ff;
+  --pink-soft: #ffe6f4;
+  --pink-mid: #ffcfe9;
+  --grey-soft: #eceef2;
+
+  /* Surfaces et textes */
+  --panel: #f4f7fb;
+  --line: #dfe6ee;
+  --line-strong: #8696a8;
+  --text: #12324f;
+  --text-muted: #566a7f;
+
+  /* États (toujours accompagnés d'une icône et d'un texte) */
+  --success: #15966a;
+  --success-text: #0d6b4b;
+  --success-soft: #e2f5ee;
+  --warning: #e99a26;
+  --warning-text: #8a5200;
+  --warning-soft: #fdf1de;
+  --danger: #d94a4a;
+  --danger-text: #ad2c2c;
+  --danger-soft: #fdeaea;
+
+  --font: 'Google Sans Variable', 'Google Sans', system-ui, sans-serif;
+
+  --radius-s: 8px;
+  --radius: 14px;
+  --radius-shell: 28px;
+  --shadow: 0 8px 24px rgb(9 77 130 / 8%);
+  --shadow-pop: 0 14px 40px rgb(9 50 90 / 20%);
+
+  --rail: 88px;
+  --rail-open: 252px;
+}
